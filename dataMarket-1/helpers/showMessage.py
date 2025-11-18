@@ -1,0 +1,22 @@
+def list(product):
+        print('Se agrego el siguiente producto: ')
+        print('--------------------------------')
+        print(f'Nombre: {product['name']}')
+        print('--------------------------------')
+        print(f'Precio: {product['price']}')
+        print('--------------------------------')
+        print(f'Cantidad: {product['quantity']}')
+        print('--------------------------------')
+        print(f'¿Vencido?: {product['off']}')
+
+def off(productsOff):
+        print('--------------------------------')
+        print('El producto esta vencido: ')
+        print('--------------------------------')
+        print(f'Nombre: {productsOff['name']}')
+        print('--------------------------------')
+        print(f'Precio: {productsOff['price']}')
+        print('--------------------------------')
+        print(f'Cantidad: {productsOff['quantity']}')
+        print('--------------------------------')
+        print(f'¿Vencido?: {productsOff['off']}')
